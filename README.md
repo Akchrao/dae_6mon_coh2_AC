@@ -89,7 +89,7 @@ building block to that capstone, and every claim links to evidence. All people a
 │
 └── Documentation
     ├── docs/                                 # GitHub Pages portfolio site and ADRs
-    └── Semester_2/ … Semester_5/             # What each semester covered
+    └── Semester_2/ … Semester_6/             # What each semester covered
 ```
 
 ---
@@ -291,7 +291,7 @@ With thanks to the DAE instructors, mentors and my Cohort 2 classmates.
 
 ## 22. Repository History
 
-Every course has its own lower-case folder at the top level. `Semester_2/` … `Semester_5/` hold only a README describing
+Every course has its own lower-case folder at the top level. `Semester_2/` … `Semester_6/` hold only a README describing
 what that semester covered and planned. On 2026-11-03 the courses were grouped under `Semester_N/` folders
 ([`reorganize_repo.py`](Care_Access_Navigator/10_Scripts/01_Setup/reorganize_repo.py)). On 2026-11-05 they were moved back
 to the top level and the status updates and teach-backs were gathered in one folder
