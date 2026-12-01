@@ -341,7 +341,10 @@ that the controls really work, and prove it with evidence.
 **LinkedIn:** [akhila-chennamaneni](https://www.linkedin.com/in/akhila-chennamaneni-228651236)
 **Portfolio:** [akchrao.github.io/dae_6mon_coh2_AC](https://akchrao.github.io/dae_6mon_coh2_AC/)
 
-With thanks to the DAE instructors, mentors and my Cohort 2 classmates.
+### Special Thanks
+
+- The whole **DAE team** for the cohort-based learning program, the guidance and the support throughout these six months
+- My **peers in DAE Cohort 2** for learning together, sharing ideas and helping each other along the way
 
 ---
 
