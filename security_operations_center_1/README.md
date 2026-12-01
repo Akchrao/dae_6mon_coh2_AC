@@ -1,5 +1,12 @@
 # Security Operations Center 1
 
+> Part of the DAE 6-Month Cybersecurity Program (Cohort 2) · Akhila Chennamaneni · applied to the capstone
+> **Care Access Navigator** for HealthLine Regional Medical Center (HRMC, a fictional hospital; synthetic data only).
+
+## Overview
+
+Security Operations Center 1 asked for SOC operations, SIEM implementation, threat detection and incident response documentation. A local Wazuh 4.9.2 SIEM was built in Docker, fed with the Care Access Navigator capstone logs, and used to detect and investigate scenario SOC1-SCN-01 through to a recorded case.
+
 Final project submission: [`Security_Operations_Center_1_Submission.pdf`](Security_Operations_Center_1_Submission.pdf) (14 pages).
 
 Built on a Wazuh 4.9.2 single-node SIEM (manager, indexer, dashboard) in Docker with a MailHog test mailbox,
@@ -21,3 +28,21 @@ fed with the Care Access Navigator capstone logs. Everything runs locally at no 
 | `case_management/` | Case database (`irtrack.py` from Incident Response 1) and the SOC1-2026-001 record |
 | `screenshots/` | Wazuh dashboard and mailbox screenshots |
 | `build/soc1.html` | Source of the PDF |
+
+## Tools and Frameworks
+
+- **Tools:** Wazuh 4.9.2 (manager, indexer, dashboard), Docker, MailHog, Mermaid, Python (log replay), Keycloak and capstone logs, case database (`irtrack.py` from Incident Response 1)
+- **Frameworks / standards:** NIST SP 800-61 (incident handling), MITRE ATT&CK, HIPAA
+
+## Skills Demonstrated
+
+- Building and configuring a SIEM with multiple log sources
+- Writing custom and correlation detection rules
+- Setting up alert email notifications
+- Investigating a multi-step scenario from alerts to case record
+- Documenting SOC workflows, shift handover and escalation
+- Incident response triage and case management
+
+## Purpose
+
+This course applies to the capstone **Care Access Navigator** and builds evidence-based skills toward an IAM and GRC analyst role.

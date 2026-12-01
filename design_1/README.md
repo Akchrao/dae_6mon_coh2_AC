@@ -1,5 +1,11 @@
 # Design 1: MoodBuddy design project
 
+> Part of the DAE 6-Month Cybersecurity Program (Cohort 2) · Akhila Chennamaneni · Semester 2
+
+## Overview
+
+Design 1 applied design thinking to MoodBuddy, my Python mood tracker. The project document walks through an empathy map for a sample user, three research sources, a purpose statement, three brainstormed ideas and a conversational prototype built from the real program.
+
 Semester 2 course. The design thinking behind my Python mood tracker **MoodBuddy**
 ([`../python_1/MoodBuddy.py`](../python_1/MoodBuddy.py)).
 
@@ -25,3 +31,20 @@ Submission: [`MoodBuddy_Design_1_Project_Document.pdf`](MoodBuddy_Design_1_Proje
 2. How We Feel, https://howwefeel.org, built with the Yale Center for Emotional Intelligence (market research)
 3. Lieberman, M. D., et al. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in
    response to affective stimuli. *Psychological Science, 18*(5), 421–428.
+
+## Tools and Frameworks
+
+- **Tools:** Python (MoodBuddy program), Figma (flowchart)
+- **Methods:** Design thinking: empathy map, research, purpose statement, brainstorming, conversational prototype
+
+## Skills Demonstrated
+
+- Building an empathy map for a target user
+- Market and academic research (two apps, one peer-reviewed study)
+- Writing a clear purpose statement
+- Brainstorming and choosing between design options
+- Prototyping a user conversation from a working program
+
+## Purpose
+
+Shows I can start from the user's needs before building, the same user-centered thinking I apply to access design in the Care Access Navigator capstone.

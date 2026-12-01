@@ -1,5 +1,12 @@
 # Security Monitoring 1
 
+> Part of the DAE 6-Month Cybersecurity Program (Cohort 2) · Akhila Chennamaneni · applied to the capstone
+> **Care Access Navigator** for HealthLine Regional Medical Center (HRMC, a fictional hospital; synthetic data only).
+
+## Overview
+
+Security Monitoring 1 asked for a monitoring environment, security event analysis, monitoring implementation and security reporting. The Wazuh 4.9.2 lab from SOC 1 was extended with a live Linux agent, imported synthetic Windows Security events and the capstone Keycloak and EHR logs. Results: 9/9 attack steps detected, 0 false positives at level 10+ in the 7-day baseline week, and a median of 1.5 s from event to alert.
+
 Final project submission: [`Security_Monitoring_1_Submission.pdf`](Security_Monitoring_1_Submission.pdf) (20 pages).
 
 Wazuh 4.9.2 lab for HealthLine Regional Medical Center (HRMC): a **live Linux agent** (`hrmc-linux-srv01`), **imported Windows Security
@@ -21,3 +28,21 @@ Reproduce (lab running from `~/soc1-lab/wazuh-docker/single-node`): build `lab/D
 
 Passwords in these files (`admin`/`SecretPassword`, `Lab-Only-Pass-*`) are the published Wazuh Docker defaults and throwaway
 container accounts for this local lab only; they are not used anywhere else.
+
+## Tools and Frameworks
+
+- **Tools:** Wazuh 4.9.2 (live Linux agent, rules, dashboard), Docker, MailHog, Mermaid, Python (scenario, health check, analysis), Keycloak and EHR logs
+- **Frameworks / standards:** HIPAA
+
+## Skills Demonstrated
+
+- Deploying and verifying a monitoring agent
+- Writing rules for authentication, file access and network activity
+- Correlating events across log sources
+- Building baselines and a health check for the monitoring stack
+- Measuring detection coverage, false positives and alert latency
+- Writing alert templates, summary reports and dashboards
+
+## Purpose
+
+This course applies to the capstone **Care Access Navigator** and builds evidence-based skills toward an IAM and GRC analyst role.
