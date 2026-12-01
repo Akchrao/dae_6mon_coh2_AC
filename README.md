@@ -15,24 +15,27 @@
 2. [Repository Structure Overview](#2-repository-structure-overview)
 3. [Technologies and Tools](#3-technologies-and-tools)
 4. [Capstone Highlights: Care Access Navigator](#4-capstone-highlights-care-access-navigator)
-5. [Identity and Access Management](#5-identity-and-access-management)
-6. [Governance, Risk and Compliance](#6-governance-risk-and-compliance)
-7. [Security Monitoring, SOC and Incident Response](#7-security-monitoring-soc-and-incident-response)
-8. [Cloud and Network Security](#8-cloud-and-network-security)
-9. [Threat Analysis and Vulnerability Management](#9-threat-analysis-and-vulnerability-management)
-10. [Foundations: Programming, Logic and Design](#10-foundations-programming-logic-and-design)
-11. [Unix/Linux](#11-unixlinux)
-12. [Prompt Engineering and AI](#12-prompt-engineering-and-ai)
-13. [Open-Source Contribution](#13-open-source-contribution)
-14. [Continuous Learning and Career Development](#14-continuous-learning-and-career-development)
-15. [Core Technical Competencies](#15-core-technical-competencies)
-16. [Professional Methodologies](#16-professional-methodologies)
-17. [Learning Outcomes Summary](#17-learning-outcomes-summary)
-18. [Career Readiness](#18-career-readiness)
-19. [Competency Metrics](#19-competency-metrics)
-20. [Conclusion](#20-conclusion)
-21. [Contact](#21-contact)
-22. [Repository History](#22-repository-history)
+5. [Advanced Specializations (Semester 6)](#5-advanced-specializations-semester-6)
+6. [Identity and Access Management](#6-identity-and-access-management)
+7. [Governance, Risk and Compliance](#7-governance-risk-and-compliance)
+8. [Security Monitoring, SOC and Incident Response](#8-security-monitoring-soc-and-incident-response)
+9. [Cloud and Network Security](#9-cloud-and-network-security)
+10. [Threat Analysis and Vulnerability Management](#10-threat-analysis-and-vulnerability-management)
+11. [Foundations: Programming, Logic and Design](#11-foundations-programming-logic-and-design)
+12. [Unix/Linux](#12-unixlinux)
+13. [Prompt Engineering and AI](#13-prompt-engineering-and-ai)
+14. [Open-Source Contribution](#14-open-source-contribution)
+15. [Continuous Learning and Career Development](#15-continuous-learning-and-career-development)
+16. [Repository Automation and Version Control](#16-repository-automation-and-version-control)
+17. [Technical Documentation and Portfolio Development](#17-technical-documentation-and-portfolio-development)
+18. [Core Technical Competencies](#18-core-technical-competencies)
+19. [Professional Methodologies](#19-professional-methodologies)
+20. [Learning Outcomes Summary](#20-learning-outcomes-summary)
+21. [Career Readiness](#21-career-readiness)
+22. [Competency Metrics](#22-competency-metrics)
+23. [Conclusion](#23-conclusion)
+24. [Contact](#24-contact)
+25. [Repository History](#25-repository-history)
 
 ---
 
@@ -134,7 +137,33 @@ tracked it openly as a High risk ([story](journey/01_leaver_gap.md)).
 
 ---
 
-## 5. Identity and Access Management
+## 5. Advanced Specializations (Semester 6)
+
+The final semester built four advanced courses on top of the capstone, plus a first open-source contribution.
+
+### Compliance 2
+[`compliance_2/`](compliance_2/): HRMC expanded into a multinational group (US, Ireland, Germany, India). A unified control
+map, a live read-only sync from CISO Assistant with an automated compliance workflow, audit analytics, a **100,000-run
+Monte Carlo** risk model and KPI tracking, delivered as a 21-page PDF and a 17-sheet workbook.
+
+### Security Operations Center 1
+[`security_operations_center_1/`](security_operations_center_1/): a Wazuh 4.9.2 SIEM in Docker fed with the capstone logs;
+SOC operations documentation, detection, and a scenario investigated through to a recorded case.
+
+### Security Monitoring 1
+[`security_monitoring_1/`](security_monitoring_1/): the SOC lab extended with a live Linux agent and synthetic Windows
+events: **9/9** attack steps detected, **0** false positives at level 10+ in a baseline week, median **1.5 s** to alert.
+
+### Cybersecurity Basics 2
+[`cybersecurity_basics_2/`](cybersecurity_basics_2/): Zero Trust and defense in depth, real alerts investigated and
+resolved, SSH hardening on the lab server, a security policy, playbooks and a knowledge base.
+
+### Open-Source Contribution
+[`contribution/`](contribution/): AiEnsured agentest Issue #174, pull request #498 **merged**.
+
+---
+
+## 6. Identity and Access Management
 
 - **Federation:** Entra ID → Keycloak over OpenID Connect; the job role travels with the sign-in
 - **Least privilege:** 7 job roles and groups; each app admits only its approved roles
@@ -144,7 +173,7 @@ tracked it openly as a High risk ([story](journey/01_leaver_gap.md)).
 
 ---
 
-## 6. Governance, Risk and Compliance
+## 7. Governance, Risk and Compliance
 
 | Course | Highlights |
 |---|---|
@@ -155,7 +184,7 @@ tracked it openly as a High risk ([story](journey/01_leaver_gap.md)).
 
 ---
 
-## 7. Security Monitoring, SOC and Incident Response
+## 8. Security Monitoring, SOC and Incident Response
 
 | Course | Highlights |
 |---|---|
@@ -166,7 +195,7 @@ tracked it openly as a High risk ([story](journey/01_leaver_gap.md)).
 
 ---
 
-## 8. Cloud and Network Security
+## 9. Cloud and Network Security
 
 | Course | Highlights |
 |---|---|
@@ -175,13 +204,13 @@ tracked it openly as a High risk ([story](journey/01_leaver_gap.md)).
 
 ---
 
-## 9. Threat Analysis and Vulnerability Management
+## 10. Threat Analysis and Vulnerability Management
 
 - [Cyber Threats and Vulnerabilities 1](cyber_threats_and_vulnerabilities_1/): malware analysis of a real AgentTesla sample with VirusTotal and MITRE ATT&CK mapping, a phishing simulation with SET, threat-group research (SilverTerrier, Orangeworm) and a threat intelligence plan
 
 ---
 
-## 10. Foundations: Programming, Logic and Design
+## 11. Foundations: Programming, Logic and Design
 
 | Course | Highlights |
 |---|---|
@@ -193,25 +222,25 @@ tracked it openly as a High risk ([story](journey/01_leaver_gap.md)).
 
 ---
 
-## 11. Unix/Linux
+## 12. Unix/Linux
 
 - [Unix 1](unix_1/) and [Unix 2](unix_2/): Linux command line and administration, later used for every lab in this repository
 
 ---
 
-## 12. Prompt Engineering and AI
+## 13. Prompt Engineering and AI
 
 - [Prompt Engineering 1](prompt_engineering_1/): prompt design and iteration with ChatGPT, token counting, catching and correcting an AI hallucination, and verifying sources
 
 ---
 
-## 13. Open-Source Contribution
+## 14. Open-Source Contribution
 
 - [`contribution/`](contribution/): my first open-source contribution, a documentation fix for AiEnsured agentest (Issue #174). **Pull request #498 was merged.**
 
 ---
 
-## 14. Continuous Learning and Career Development
+## 15. Continuous Learning and Career Development
 
 - [`journey/`](journey/): seven real problems I solved and what each taught me
 - [`learning/`](learning/): learning a new GRC tool on my own, start to finish
@@ -220,7 +249,34 @@ tracked it openly as a High risk ([story](journey/01_leaver_gap.md)).
 
 ---
 
-## 15. Core Technical Competencies
+## 16. Repository Automation and Version Control
+
+- **Identity automation:** [`can_iam.py`](Care_Access_Navigator/10_Scripts/02_IAM_Automation/can_iam.py) runs joiners,
+  movers, leavers, access reviews and verification checks; [`e2e_tests.py`](Care_Access_Navigator/10_Scripts/02_IAM_Automation/e2e_tests.py)
+  runs the 10 end-to-end test cases; [`export_logs.py`](Care_Access_Navigator/10_Scripts/02_IAM_Automation/export_logs.py) exports and hashes the logs
+- **GRC as code:** one data file ([`grc_data.py`](Care_Access_Navigator/10_Scripts/03_GRC_Build/grc_data.py)) feeds the
+  builders for workbooks and PDFs, and [loaders](Care_Access_Navigator/10_Scripts/04_CISO_Assistant/) put the registers into CISO Assistant
+- **Course automation:** compliance workflow and CISO Assistant sync ([`compliance_2/automation/`](compliance_2/automation/)),
+  lab health check and dashboard builder ([`security_monitoring_1/lab/`](security_monitoring_1/lab/))
+- **Version control:** every document, script and screenshot versioned in Git and GitHub; secrets kept out with a
+  git-ignored `.env` and placeholder `.env.example`; fork, branch and signed-off commits for open-source work
+
+---
+
+## 17. Technical Documentation and Portfolio Development
+
+- **Consistent deliverables:** one PDF per rubric criterion in a shared house style
+  ([`10_Scripts/05_Doc_Style/`](Care_Access_Navigator/10_Scripts/05_Doc_Style/))
+- **A README in every folder,** plus [`journey/`](journey/) write-ups of real problems solved
+- **Diagrams:** network topology and final network and security architecture (Lucidchart / draw.io), workflow and
+  flowchart diagrams (Mermaid, Figma) in [`Care_Access_Navigator/02_Diagrams/`](Care_Access_Navigator/02_Diagrams/)
+- **Portfolio website:** [`docs/`](docs/) (Jekyll on GitHub Pages) with architecture decision records in
+  [`docs/adr/`](docs/adr/) (SIEM choice, virtual machine management, OpenCTI scope)
+- **Communication:** weekly status updates, teach-backs, a 5-minute demo script and a story-based final presentation
+
+---
+
+## 18. Core Technical Competencies
 
 | Domain | Demonstrated Skills |
 |---|---|
@@ -232,7 +288,7 @@ tracked it openly as a High risk ([story](journey/01_leaver_gap.md)).
 
 ---
 
-## 16. Professional Methodologies
+## 19. Professional Methodologies
 
 - **Evidence first:** every "done" points to a file, a screenshot or a test result
 - **Test the person who should be stopped,** not just the one who should get in
@@ -241,7 +297,7 @@ tracked it openly as a High risk ([story](journey/01_leaver_gap.md)).
 
 ---
 
-## 17. Learning Outcomes Summary
+## 20. Learning Outcomes Summary
 
 - Access is a lifecycle: it has to follow people when they join, move and leave
 - Set up is not the same as working: test it
@@ -250,7 +306,7 @@ tracked it openly as a High risk ([story](journey/01_leaver_gap.md)).
 
 ---
 
-## 18. Career Readiness
+## 21. Career Readiness
 
 - Target role: **IAM Analyst or GRC Analyst**, in any sector
 - A complete, evidence-backed capstone that connects identity, monitoring and governance
@@ -259,7 +315,7 @@ tracked it openly as a High risk ([story](journey/01_leaver_gap.md)).
 
 ---
 
-## 19. Competency Metrics
+## 22. Competency Metrics
 
 | Category | Achievement |
 |---|---|
@@ -270,7 +326,7 @@ tracked it openly as a High risk ([story](journey/01_leaver_gap.md)).
 
 ---
 
-## 20. Conclusion
+## 23. Conclusion
 
 This repository is the record of six months of going from almost no security background to a working, tested and
 documented identity and governance program for a hospital. The common thread is simple: control who has access, test
@@ -278,7 +334,7 @@ that the controls really work, and prove it with evidence.
 
 ---
 
-## 21. Contact
+## 24. Contact
 
 **Author:** Akhila Chennamaneni
 **GitHub:** [Akchrao](https://github.com/Akchrao)
@@ -289,7 +345,7 @@ With thanks to the DAE instructors, mentors and my Cohort 2 classmates.
 
 ---
 
-## 22. Repository History
+## 25. Repository History
 
 Every course has its own lower-case folder at the top level. `Semester_2/` … `Semester_6/` hold only a README describing
 what that semester covered and planned. On 2026-11-03 the courses were grouped under `Semester_N/` folders

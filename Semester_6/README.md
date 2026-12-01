@@ -38,3 +38,17 @@ the leaver gap that was caught, the GRC traceability recording in CISO Assistant
 
 After the evidence was captured, the Cloud Security 1 Azure resources were deleted and the subscription was cancelled
 on December 1, 2026; the PDFs and screenshots in [`cloud_security_1/`](../cloud_security_1/) are the record of the build.
+
+## Purpose
+
+Brings the program together: the advanced courses extend the capstone into compliance at scale, security operations and
+monitoring, and day-to-day defense, while the open-source contribution and final documentation prepare the portfolio for
+an IAM or GRC Analyst role.
+
+## Skills Demonstrated
+
+- Running a compliance program across several countries and quantifying risk with simulation
+- Building and operating a SIEM, writing detection rules and investigating alerts to closure
+- Hardening a server and writing security policies, playbooks and a knowledge base
+- Contributing to an open-source project through a reviewed, merged pull request
+- Documenting a whole program clearly, with evidence for every claim
