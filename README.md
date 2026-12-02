@@ -355,8 +355,9 @@ what that semester covered and planned. On 2026-11-03 the courses were grouped u
 ([`reorganize_repo.py`](Care_Access_Navigator/10_Scripts/01_Setup/reorganize_repo.py)). On 2026-11-05 they were moved back
 to the top level and the status updates and teach-backs were gathered in one folder
 ([`revert_course_layout.py`](Care_Access_Navigator/10_Scripts/01_Setup/revert_course_layout.py)). Capstone-only folders from
-before 2026-11-03 (`capstone_next_steps/`, `Claude outputs/`, `extra/`, `keycloak_EntraID/`,
-`care-access-navigator-iam-lab/`) still hold a README pointing to where their files now live in `Care_Access_Navigator/`.
+before 2026-11-03 (`extra/`, `keycloak_EntraID/`, `care-access-navigator-iam-lab/`) still hold a README pointing to where
+their files now live in `Care_Access_Navigator/`; `capstone_next_steps/` and `Claude outputs/` held only such pointers and
+were removed on 2026-12-02 (their history stays in git).
 [`CONTINUE_ON_WINDOWS.md`](CONTINUE_ON_WINDOWS.md) explains how to continue this work on the Windows laptop.
 
 ---
